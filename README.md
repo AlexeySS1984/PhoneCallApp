@@ -99,7 +99,9 @@ dotnet run --project PhoneCallCalculator.TestRunner
 ---
 
 ## Скриншот 
-![Тесты]tests.png)
+
+![Тесты](tests.png)
+
 ---
 
 ## Тестовые сценарии
