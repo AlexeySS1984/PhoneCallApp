@@ -4,7 +4,7 @@
 
 | Поле | Значение |
 |------|----------|
-| **ФИО** | Студент Иванов Иван |
+| **ФИО** | Солдатов А. С. |
 | **Вариант** | №6 |
 | **Дата выполнения** | 03.04.2026 |
 
@@ -20,31 +20,6 @@
 
 ---
 
-## Структура проекта
-
-```
-PhoneCallApp/
-├── PhoneCallApp.sln                        # Файл решения Visual Studio
-│
-├── PhoneCallCalculator.Core/               # Библиотека бизнес-логики
-│   └── CallCostCalculator.cs               # Класс расчёта стоимости
-│
-├── PhoneCallCalculator.WPF/                # WPF-приложение
-│   ├── App.xaml / App.xaml.cs
-│   ├── MainWindow.xaml                     # UI (с XAML-комментариями)
-│   └── MainWindow.xaml.cs                  # Код окна
-│
-├── PhoneCallCalculator.Tests/              # NUnit автотесты (для Windows)
-│   └── CallCostCalculatorTests.cs          # 31 тестовый метод
-│
-├── PhoneCallCalculator.TestRunner/         # Standalone тест-раннер (без NuGet)
-│   └── Program.cs                          # 31 тест, запускаются на Linux/Windows
-│
-├── testing-scenarios.docx                  # Заполненные тест-сценарии
-└── README.md                               # Этот файл
-```
-
----
 
 ## Формула расчёта
 
@@ -123,13 +98,8 @@ dotnet run --project PhoneCallCalculator.TestRunner
 
 ---
 
-## Скриншот Обозревателя тестов
-
-> _(Скриншот делается после запуска тестов в Visual Studio на Windows.
-> Откройте решение, выполните `dotnet restore`, затем запустите все тесты
-> через меню **Тест → Запустить все тесты**. Сделайте скриншот вкладки
-> «Обозреватель тестов» и вставьте его сюда.)_
-
+## Скриншот 
+![Тесты]tests.png)
 ---
 
 ## Тестовые сценарии

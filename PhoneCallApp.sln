@@ -1,34 +1,43 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.0.31903.59
+VisualStudioVersion = 17.14.36811.4
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhoneCallCalculator.Core", "PhoneCallCalculator.Core\PhoneCallCalculator.Core.csproj", "{4978D1C6-0051-4190-927A-8AF266B3ED9D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhoneCallCalculator.WPF", "PhoneCallApp\PhoneCallCalculator.WPF.csproj", "{35C4A9FC-22E7-4B10-89F6-32CC4BF90C37}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhoneCallCalculator.Tests", "PhoneCallCalculator.Tests\PhoneCallCalculator.Tests.csproj", "{DB8268E5-3787-49C4-B4DC-EB799EF62377}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhoneCallCalculator.Core", "PhoneCallCalculator.Core\PhoneCallCalculator.Core.csproj", "{795B812A-C88E-ED22-82A2-E3797892C59B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhoneCallCalculator.TestRunner", "PhoneCallCalculator.TestRunner\PhoneCallCalculator.TestRunner.csproj", "{81AAFEF8-7FC2-4927-8A06-3169DB1F4715}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhoneCallCalculator.TestRunner", "PhoneCallCalculator.TestRunner\PhoneCallCalculator.TestRunner.csproj", "{C0B2C37A-B714-71F1-48A7-ED94CB569F11}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhoneCallCalculator.Tests", "PhoneCallCalculator.Tests\PhoneCallCalculator.Tests.csproj", "{09C14FA3-EE73-E005-ACEF-E3EB4C09817C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35C4A9FC-22E7-4B10-89F6-32CC4BF90C37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35C4A9FC-22E7-4B10-89F6-32CC4BF90C37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35C4A9FC-22E7-4B10-89F6-32CC4BF90C37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35C4A9FC-22E7-4B10-89F6-32CC4BF90C37}.Release|Any CPU.Build.0 = Release|Any CPU
+		{795B812A-C88E-ED22-82A2-E3797892C59B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{795B812A-C88E-ED22-82A2-E3797892C59B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{795B812A-C88E-ED22-82A2-E3797892C59B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{795B812A-C88E-ED22-82A2-E3797892C59B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C0B2C37A-B714-71F1-48A7-ED94CB569F11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0B2C37A-B714-71F1-48A7-ED94CB569F11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0B2C37A-B714-71F1-48A7-ED94CB569F11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0B2C37A-B714-71F1-48A7-ED94CB569F11}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09C14FA3-EE73-E005-ACEF-E3EB4C09817C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09C14FA3-EE73-E005-ACEF-E3EB4C09817C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09C14FA3-EE73-E005-ACEF-E3EB4C09817C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09C14FA3-EE73-E005-ACEF-E3EB4C09817C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
-	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{4978D1C6-0051-4190-927A-8AF266B3ED9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{4978D1C6-0051-4190-927A-8AF266B3ED9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{4978D1C6-0051-4190-927A-8AF266B3ED9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{4978D1C6-0051-4190-927A-8AF266B3ED9D}.Release|Any CPU.Build.0 = Release|Any CPU
-		{DB8268E5-3787-49C4-B4DC-EB799EF62377}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{DB8268E5-3787-49C4-B4DC-EB799EF62377}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{DB8268E5-3787-49C4-B4DC-EB799EF62377}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{DB8268E5-3787-49C4-B4DC-EB799EF62377}.Release|Any CPU.Build.0 = Release|Any CPU
-		{81AAFEF8-7FC2-4927-8A06-3169DB1F4715}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{81AAFEF8-7FC2-4927-8A06-3169DB1F4715}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{81AAFEF8-7FC2-4927-8A06-3169DB1F4715}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{81AAFEF8-7FC2-4927-8A06-3169DB1F4715}.Release|Any CPU.Build.0 = Release|Any CPU
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B3019E9E-B226-48E5-9E5F-0ACE5A29A5BD}
 	EndGlobalSection
 EndGlobal
