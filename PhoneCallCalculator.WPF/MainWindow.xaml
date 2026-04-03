@@ -1,0 +1,109 @@
+<Window x:Class="PhoneCallCalculator.WPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Стоимость телефонного разговора"
+        Height="420" Width="520"
+        ResizeMode="CanMinimize"
+        WindowStartupLocation="CenterScreen">
+
+    <!-- ===== Основной контейнер окна ===== -->
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <!-- Строка для полей ввода и группы дней недели -->
+            <RowDefinition Height="Auto"/>
+            <!-- Строка для поля "Стоимость" -->
+            <RowDefinition Height="Auto"/>
+            <!-- Строка для кнопки "Вычислить" -->
+            <RowDefinition Height="Auto"/>
+            <!-- Строка для области ошибок / статусной строки -->
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- ===== Верхняя секция: ввод данных + выбор дня недели ===== -->
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <!-- Левый столбец: поля ввода длительности и цены -->
+                <ColumnDefinition Width="*"/>
+                <!-- Правый столбец: GroupBox с радиокнопками дней недели -->
+                <ColumnDefinition Width="200"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- ===== Левая панель: Длительность и Цена ===== -->
+            <StackPanel Grid.Column="0" Margin="0,0,12,0">
+
+                <!-- Метка и поле ввода длительности разговора -->
+                <Label Content="Длительность (мин):" Margin="0,8,0,2"/>
+                <TextBox x:Name="TxtDuration"
+                         x:Uid="TxtDuration"
+                         ToolTip="Введите длительность разговора в минутах (целое или дробное число)"
+                         Height="28"
+                         VerticalContentAlignment="Center"
+                         Padding="4,0"/>
+
+                <!-- Метка и поле ввода цены за минуту -->
+                <Label Content="Цена (мин):" Margin="0,12,0,2"/>
+                <TextBox x:Name="TxtPrice"
+                         x:Uid="TxtPrice"
+                         ToolTip="Введите стоимость одной минуты разговора"
+                         Height="28"
+                         VerticalContentAlignment="Center"
+                         Padding="4,0"/>
+            </StackPanel>
+
+            <!-- ===== Правая панель: Группа выбора дня недели ===== -->
+            <GroupBox Grid.Column="1"
+                      Header="День недели"
+                      Padding="8,4">
+                <StackPanel>
+                    <!-- Радиокнопки для выбора дня недели.
+                         GroupName="DayOfWeek" обеспечивает взаимное исключение. -->
+                    <RadioButton x:Name="RbMonday"    Content="понедельник" GroupName="DayOfWeek" Margin="0,2"/>
+                    <RadioButton x:Name="RbTuesday"   Content="вторник"     GroupName="DayOfWeek" Margin="0,2"/>
+                    <RadioButton x:Name="RbWednesday" Content="среда"       GroupName="DayOfWeek" Margin="0,2"/>
+                    <RadioButton x:Name="RbThursday"  Content="четверг"     GroupName="DayOfWeek" Margin="0,2"/>
+                    <RadioButton x:Name="RbFriday"    Content="пятница"     GroupName="DayOfWeek" Margin="0,2"/>
+                    <!-- Выходные дни — дают скидку 15% -->
+                    <RadioButton x:Name="RbSaturday"  Content="суббота"     GroupName="DayOfWeek" Margin="0,2"
+                                 ToolTip="Выходной день: скидка 15%"/>
+                    <RadioButton x:Name="RbSunday"    Content="воскресенье" GroupName="DayOfWeek" Margin="0,2" IsChecked="True"
+                                 ToolTip="Выходной день: скидка 15%"/>
+                </StackPanel>
+            </GroupBox>
+        </Grid>
+
+        <!-- ===== Поле результата: Стоимость ===== -->
+        <StackPanel Grid.Row="1" Margin="0,16,0,0">
+            <Label Content="Стоимость:"/>
+            <!-- Поле результата — только для чтения, выделено фоном -->
+            <TextBox x:Name="TxtResult"
+                     x:Uid="TxtResult"
+                     IsReadOnly="True"
+                     Background="#F0F8FF"
+                     FontWeight="Bold"
+                     FontSize="14"
+                     Height="32"
+                     VerticalContentAlignment="Center"
+                     Padding="4,0"/>
+        </StackPanel>
+
+        <!-- ===== Кнопка "Вычислить" ===== -->
+        <Button Grid.Row="2"
+                x:Name="BtnCalculate"
+                Content="Вычислить"
+                Height="34"
+                Width="140"
+                Margin="0,16,0,0"
+                HorizontalAlignment="Right"
+                Click="BtnCalculate_Click"
+                ToolTip="Нажмите для расчёта стоимости разговора"/>
+
+        <!-- ===== Строка сообщений об ошибках ===== -->
+        <!-- Отображается только при ошибке валидации -->
+        <TextBlock Grid.Row="3"
+                   x:Name="TxtError"
+                   Foreground="Red"
+                   TextWrapping="Wrap"
+                   Margin="0,8,0,0"
+                   Visibility="Collapsed"/>
+    </Grid>
+</Window>

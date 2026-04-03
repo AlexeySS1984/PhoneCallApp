@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhoneCallCalculator.Core", "PhoneCallCalculator.Core\PhoneCallCalculator.Core.csproj", "{4978D1C6-0051-4190-927A-8AF266B3ED9D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhoneCallCalculator.Tests", "PhoneCallCalculator.Tests\PhoneCallCalculator.Tests.csproj", "{DB8268E5-3787-49C4-B4DC-EB799EF62377}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhoneCallCalculator.TestRunner", "PhoneCallCalculator.TestRunner\PhoneCallCalculator.TestRunner.csproj", "{81AAFEF8-7FC2-4927-8A06-3169DB1F4715}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4978D1C6-0051-4190-927A-8AF266B3ED9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4978D1C6-0051-4190-927A-8AF266B3ED9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4978D1C6-0051-4190-927A-8AF266B3ED9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4978D1C6-0051-4190-927A-8AF266B3ED9D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB8268E5-3787-49C4-B4DC-EB799EF62377}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB8268E5-3787-49C4-B4DC-EB799EF62377}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB8268E5-3787-49C4-B4DC-EB799EF62377}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB8268E5-3787-49C4-B4DC-EB799EF62377}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81AAFEF8-7FC2-4927-8A06-3169DB1F4715}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81AAFEF8-7FC2-4927-8A06-3169DB1F4715}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81AAFEF8-7FC2-4927-8A06-3169DB1F4715}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81AAFEF8-7FC2-4927-8A06-3169DB1F4715}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
